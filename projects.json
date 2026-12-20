@@ -1,0 +1,69 @@
+[
+  {
+    "name": "ProcureAI",
+    "repo": "Procure-Ai",
+    "description": "Evidence-first procurement and bid-readiness workflows for MSMEs, with document extraction and explainable compliance checks.",
+    "stack": [
+      "FastAPI",
+      "React",
+      "TypeScript",
+      "PostgreSQL",
+      "Gemini"
+    ],
+    "status": "In development"
+  },
+  {
+    "name": "Smart Bus AI",
+    "repo": "smart-bus",
+    "description": "Connected transport platform for live fleet tracking, passenger and driver workflows, predictive ETAs, and route intelligence.",
+    "stack": [
+      "Next.js",
+      "NestJS",
+      "FastAPI",
+      "Supabase",
+      "Turborepo"
+    ],
+    "status": "Building"
+  },
+  {
+    "name": "DeployMind",
+    "repo": "DeployMind",
+    "description": "Deployment-risk analysis that recalls past deployment outcomes and turns them into structured review recommendations.",
+    "stack": [
+      "Python",
+      "FastAPI",
+      "Hindsight",
+      "Jev",
+      "Groq"
+    ],
+    "status": "Prototype"
+  },
+  {
+    "name": "LearnX",
+    "repo": "LEARNX",
+    "description": "Personalized learning platform with an AI tutor, adaptive quizzes, voice interaction, and memory-based conversations.",
+    "stack": [
+      "Next.js",
+      "TypeScript",
+      "Spring Boot",
+      "Supabase",
+      "Gemini"
+    ],
+    "status": "Live",
+    "demo": "https://learnx-web.vercel.app"
+  },
+  {
+    "name": "PCOS Smart Assistant",
+    "repo": "PCOS-AI-WEBPAGE",
+    "description": "Multilingual health-awareness app with symptom tracking, educational insights, and AI-assisted Q&A.",
+    "stack": [
+      "JavaScript",
+      "Python",
+      "Flask",
+      "OpenRouter",
+      "Supabase"
+    ],
+    "status": "Live",
+    "demo": "https://pcos-ai-webpage.vercel.app"
+  }
+]
