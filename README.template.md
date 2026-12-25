@@ -1,16 +1,8 @@
-<!--
-  RANADHEER REDDY // RICKY.EXE TERMINAL PORTFOLIO
-  Layout: README.template.md | Projects: projects.json
-  Regenerate: python scripts/generate_readme.py
--->
-<p align="center">
-  <img src="https://raw.githubusercontent.com/singi-reddy-ranadheer/singi-reddy-ranadheer/main/assets/hero-banner.svg" alt="Ranadheer Reddy — AI & ML Developer Portfolio" width="100%">
-</p>
+# RANADHEER REDDY // AI & ML DEVELOPER PORTFOLIO
 
 <p align="center">
-  <a href="https://github.com/DenverCoder1/readme-typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=16&duration=3000&pause=800&color=38BDF8&center=true&vCenter=true&width=800&height=36&lines=AI%2FML+%26+Full-Stack+Software+Engineering+Internships;Building+Robust+AI+Systems+%26+Backend+APIs;GATE+2027+Track+%C2%B7+Continuous+Learning" alt="Animated typing text">
-  </a>
+  <b>B.TECH AI &amp; ML (3RD YEAR) · NMREC, HYDERABAD</b><br>
+  <sub>Seeking AI/ML and Full-Stack Software Engineering Internships</sub>
 </p>
 
 <p align="center">
@@ -18,6 +10,12 @@
   <a href="https://github.com/singi-reddy-ranadheer"><img src="https://img.shields.io/badge/GitHub-Profile-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub"></a>
   <img src="https://img.shields.io/badge/Focus-AI%2FML_%26_Systems-7C3AED?style=flat-square&logo=probot&logoColor=white" alt="Focus">
   <img src="https://img.shields.io/badge/Status-Seeking_Internships-10B981?style=flat-square&logo=codeforces&logoColor=white" alt="Status">
+</p>
+
+<p align="center">
+  <a href="https://github.com/DenverCoder1/readme-typing-svg">
+    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=16&duration=3000&pause=800&color=38BDF8&center=true&vCenter=true&width=800&height=36&lines=AI%2FML+%26+Full-Stack+Software+Engineering+Internships;Building+Robust+AI+Systems+%26+Backend+APIs;GATE+2027+Track+%C2%B7+Continuous+Learning" alt="Animated typing text">
+  </a>
 </p>
 
 ---
