@@ -27,7 +27,7 @@
 │ ricky@nmrec:~$ cat profile.txt                              │
 │ ----------------------------------------------------------- │
 │ Name      : Ranadheer Reddy                                 │
-│ Education : 3rd-year B.Tech AI & ML (NMREC, Hyderabad)       │
+│ Education : 3rd-year B.Tech AI & ML (NMREC, Hyderabad)      │
 │ Goal      : AI/ML & Full-Stack Software Engineering         │
 │ Focus     : Backend engineering, LLM apps & robust systems  │
 │ Philosophy: Build real products, test thoroughly, ship clean│
