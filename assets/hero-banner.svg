@@ -1,47 +1,104 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="340" viewBox="0 0 1200 340">
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360" role="img" aria-label="Ranadheer Reddy — AI/ML & Systems Engineer">
+  <style>
+    @keyframes bulletShot {
+      0% { transform: translate(-300px, 150px) scale(0.2); opacity: 0; fill: #ef4444; filter: drop-shadow(0 0 20px #ef4444); }
+      30% { opacity: 1; fill: #facc15; filter: drop-shadow(0 0 25px #facc15); }
+      60% { transform: translate(450px, 150px) scale(1.2); fill: #ff2222; filter: drop-shadow(0 0 35px #ff2222); }
+      80% { transform: translate(550px, 150px) scale(0.9); fill: #a855f7; }
+      100% { transform: translate(520px, 148px) scale(1); opacity: 0; }
+    }
+    @keyframes titleReveal {
+      0%, 75% { opacity: 0; transform: translateY(15px); }
+      100% { opacity: 1; transform: translateY(0); }
+    }
+    @keyframes subtitleReveal {
+      0%, 82% { opacity: 0; transform: translateY(10px); }
+      100% { opacity: 1; transform: translateY(0); }
+    }
+    @keyframes badgeReveal {
+      0%, 88% { opacity: 0; }
+      100% { opacity: 1; }
+    }
+    @keyframes pulseCard {
+      0%, 100% { stroke: rgba(34, 211, 238, 0.4); }
+      50% { stroke: rgba(168, 85, 247, 0.8); }
+    }
+    .bullet { animation: bulletShot 2.2s cubic-bezier(0.15, 0.85, 0.35, 1) forwards; }
+    .title-anim { animation: titleReveal 2.4s ease-out forwards; }
+    .sub-anim { animation: subtitleReveal 2.6s ease-out forwards; }
+    .badge-anim { animation: badgeReveal 2.8s ease-out forwards; }
+    .card-border { animation: pulseCard 5s ease-in-out infinite; }
+  </style>
   <defs>
-    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#050711"/>
-      <stop offset="0.5" stop-color="#0b1022"/>
-      <stop offset="1" stop-color="#04060f"/>
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#04060f"/>
+      <stop offset="0.5" stop-color="#0a0f24"/>
+      <stop offset="1" stop-color="#03050b"/>
     </linearGradient>
-    <linearGradient id="textGrad" x1="0" y1="0" x2="1" y2="0">
+    <linearGradient id="nameGrad" x1="0" y1="0" x2="1" y2="0">
       <stop offset="0" stop-color="#22d3ee"/>
-      <stop offset="0.5" stop-color="#a855f7"/>
-      <stop offset="1" stop-color="#facc15"/>
+      <stop offset="0.45" stop-color="#facc15"/>
+      <stop offset="1" stop-color="#a855f7"/>
     </linearGradient>
-    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
-      <path d="M32 0H0V32" fill="none" stroke="#22d3ee" stroke-opacity="0.05" stroke-width="1"/>
+    <linearGradient id="redGlow" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#ef4444"/>
+      <stop offset="1" stop-color="#f59e0b"/>
+    </linearGradient>
+    <pattern id="gridPattern" width="36" height="36" patternUnits="userSpaceOnUse">
+      <path d="M36 0H0V36" fill="none" stroke="#22d3ee" stroke-opacity="0.04" stroke-width="1"/>
     </pattern>
   </defs>
 
-  <rect width="1200" height="340" rx="16" fill="url(#bg)"/>
-  <rect width="1200" height="340" rx="16" fill="url(#grid)"/>
+  <!-- Background -->
+  <rect width="1200" height="360" rx="16" fill="url(#bgGrad)"/>
+  <rect width="1200" height="360" rx="16" fill="url(#gridPattern)"/>
 
-  <!-- Terminal Frame -->
-  <rect x="24" y="24" width="1152" height="292" rx="10" fill="#070a16" stroke="#22d3ee" stroke-width="1.5"/>
+  <!-- Main HUD Frame -->
+  <rect x="24" y="24" width="1152" height="312" rx="12" fill="#070a18" class="card-border" stroke-width="1.8"/>
 
   <!-- Top Terminal Bar -->
-  <rect x="25" y="25" width="1150" height="36" rx="9" fill="#0f152b"/>
-  <circle cx="50" cy="43" r="6" fill="#ef4444"/>
-  <circle cx="70" cy="43" r="6" fill="#facc15"/>
-  <circle cx="90" cy="43" r="6" fill="#10b981"/>
-  <text x="115" y="47" fill="#94a3b8" font-family="Consolas, monospace" font-size="13">ricky@core:~ --executive-profile</text>
+  <rect x="25" y="25" width="1150" height="38" rx="11" fill="#0b1022"/>
+  <circle cx="50" cy="44" r="6" fill="#ef4444"/>
+  <circle cx="70" cy="44" r="6" fill="#facc15"/>
+  <circle cx="90" cy="44" r="6" fill="#10b981"/>
+  <text x="118" y="48" fill="#64748b" font-family="Consolas, monospace" font-size="13">ricky@core:~ --executive-mode</text>
+  <text x="1035" y="48" fill="#22d3ee" font-family="Consolas, monospace" font-size="12" font-weight="700">SYS_ONLINE</text>
 
-  <!-- Title & Subtitle -->
-  <g transform="translate(60, 110)">
-    <text x="0" y="0" fill="#22d3ee" font-family="Consolas, monospace" font-size="13" font-weight="700" letter-spacing="3">&gt; ENGINEERING CORE INITIALIZED</text>
-    <text x="0" y="58" fill="url(#textGrad)" font-family="Segoe UI, Inter, sans-serif" font-size="52" font-weight="800" letter-spacing="-1">Ranadheer Reddy</text>
-    <text x="0" y="98" fill="#cbd5e1" font-family="Consolas, monospace" font-size="15" letter-spacing="1">AI/ML Architecture &amp; Full-Stack Systems Engineering</text>
+  <!-- Badge / Tag (Neon Red Accent) -->
+  <g class="badge-anim" transform="translate(64, 96)">
+    <rect width="185" height="28" rx="6" fill="rgba(239, 68, 68, 0.12)" stroke="#ef4444" stroke-width="1.2"/>
+    <circle cx="14" cy="14" r="4" fill="#ef4444"/>
+    <text x="28" y="18" fill="#ef4444" font-family="Consolas, monospace" font-size="11" font-weight="700" letter-spacing="1">AI/ML &amp; SYSTEMS</text>
   </g>
 
-  <!-- Status Pillar -->
-  <g transform="translate(940, 95)">
-    <rect width="180" height="150" rx="8" fill="#0b1022" stroke="#a855f7" stroke-opacity="0.4" stroke-width="1"/>
-    <text x="20" y="32" fill="#facc15" font-family="Consolas, monospace" font-size="12" font-weight="700">STATUS: ACTIVE</text>
-    <text x="20" y="62" fill="#22d3ee" font-family="Consolas, monospace" font-size="11">STACK: PYTHON</text>
-    <text x="20" y="86" fill="#a855f7" font-family="Consolas, monospace" font-size="11">SYSTEM: FASTAPI</text>
-    <text x="20" y="110" fill="#10b981" font-family="Consolas, monospace" font-size="11">BUILD: DEPLOYING</text>
-    <circle cx="152" cy="28" r="4" fill="#10b981"/>
+  <!-- Name & Title (Cyan, Gold, Legendary Purple) -->
+  <g transform="translate(64, 150)">
+    <text x="0" y="0" class="title-anim" fill="url(#nameGrad)" font-family="Segoe UI, Inter, sans-serif" font-size="54" font-weight="900" letter-spacing="-1">Ranadheer Reddy</text>
+    <text x="0" y="42" class="sub-anim" fill="#cbd5e1" font-family="Consolas, monospace" font-size="16" letter-spacing="1.5">
+      <tspan fill="#22d3ee">AI/ML Architecture</tspan> &nbsp;//&nbsp; <tspan fill="#facc15">Backend Engineering</tspan> &nbsp;//&nbsp; <tspan fill="#a855f7">Full-Stack Systems</tspan>
+    </text>
+  </g>
+
+  <!-- Right Side Architectural Tech Metrics (Legendary Purple & Gold) -->
+  <g transform="translate(900, 90)" class="badge-anim">
+    <rect width="236" height="210" rx="10" fill="#0b1022" stroke="#a855f7" stroke-opacity="0.5" stroke-width="1.2"/>
+    <text x="20" y="32" fill="#facc15" font-family="Consolas, monospace" font-size="12" font-weight="700" letter-spacing="1">ARCH_METRICS // CORE</text>
+    <path d="M20 46H216" stroke="#1e293b" stroke-width="1"/>
+
+    <text x="20" y="75" fill="#22d3ee" font-family="Consolas, monospace" font-size="12">PRIMARY : Python / Java</text>
+    <text x="20" y="105" fill="#a855f7" font-family="Consolas, monospace" font-size="12">SYSTEMS : FastAPI / Spring</text>
+    <text x="20" y="135" fill="#facc15" font-family="Consolas, monospace" font-size="12">DATA    : PostgreSQL / Supabase</text>
+    <text x="20" y="165" fill="#ef4444" font-family="Consolas, monospace" font-size="12">STATUS  : Deploying Code</text>
+
+    <rect x="20" y="180" width="196" height="4" rx="2" fill="#1e293b"/>
+    <rect x="20" y="180" width="160" height="4" rx="2" fill="url(#redGlow)"/>
+  </g>
+
+  <!-- Bullet Shot With Fire Animation element (Shoots across screen into the name) -->
+  <g class="bullet">
+    <!-- Fire trail -->
+    <path d="M-60 0L0 -12L30 0L0 12Z" fill="url(#redGlow)"/>
+    <circle cx="-30" cy="0" r="14" fill="#facc15" filter="blur(6px)"/>
+    <circle cx="0" cy="0" r="7" fill="#ffffff"/>
   </g>
 </svg>
