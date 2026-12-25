@@ -4,7 +4,7 @@
   Regenerate: python scripts/generate_readme.py
 -->
 <p align="center">
-  <img src="assets/hero-banner.svg" alt="Ranadheer Reddy — AI & ML Developer Portfolio" width="100%">
+  <img src="https://raw.githubusercontent.com/singi-reddy-ranadheer/singi-reddy-ranadheer/main/assets/hero-banner.svg" alt="Ranadheer Reddy — AI & ML Developer Portfolio" width="100%">
 </p>
 
 <p align="center">
@@ -79,12 +79,6 @@ I am a 3rd-year B.Tech student focused on Artificial Intelligence, Machine Learn
   <img src="https://github-readme-streak-stats.herokuapp.com?user=singi-reddy-ranadheer&theme=tokyonight&hide_border=true&background=070a13&ring=38BDF8&fire=A855F7&currStreakNum=10B981" alt="GitHub Streak" width="100%" />
 </p>
 </details>
-
----
-
-## 🌐 05 // OFF-DUTY (ANIME, MARVEL & CARS)
-
-<p align="center"><sub>Shonen anime (Bleach, Black Clover, JJK), Marvel cosmic universes, and high-performance automotive design.</sub></p>
 
 ---
 
