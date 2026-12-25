@@ -206,5 +206,3 @@ Multilingual health-awareness and symptom-tracking application with AI-assisted 
 </details>
 
 ---
-
-<p align="center"><sub>Want to add a project? Edit <code>projects.json</code> — the profile updates automatically.</sub></p>
