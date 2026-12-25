@@ -1,17 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="340" viewBox="0 0 1200 340" role="img" aria-label="Ranadheer Reddy — AI/ML & Backend Developer">
-  <style>
-    @keyframes glowPulse {
-      0%, 100% { text-shadow: 0 0 12px rgba(34,211,238,0.6), 0 0 25px rgba(168,85,247,0.4); }
-      50% { text-shadow: 0 0 22px rgba(34,211,238,0.9), 0 0 40px rgba(250,204,21,0.6); }
-    }
-    @keyframes borderGlow {
-      0%, 100% { stroke: #22d3ee; filter: drop-shadow(0 0 8px rgba(34,211,238,0.4)); }
-      33% { stroke: #facc15; filter: drop-shadow(0 0 10px rgba(250,204,21,0.5)); }
-      66% { stroke: #ef4444; filter: drop-shadow(0 0 10px rgba(239,68,68,0.5)); }
-    }
-    .neon-name { animation: glowPulse 4s ease-in-out infinite; }
-    .terminal-border { animation: borderGlow 6s ease-in-out infinite; }
-  </style>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="340" viewBox="0 0 1200 340">
   <defs>
     <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
       <stop offset="0" stop-color="#050711"/>
@@ -31,8 +18,8 @@
   <rect width="1200" height="340" rx="16" fill="url(#bg)"/>
   <rect width="1200" height="340" rx="16" fill="url(#grid)"/>
 
-  <!-- Terminal Frame with glowing color-shifting border -->
-  <rect x="24" y="24" width="1152" height="292" rx="10" fill="#070a16" class="terminal-border" stroke-width="1.5" stroke-dasharray="none"/>
+  <!-- Terminal Frame -->
+  <rect x="24" y="24" width="1152" height="292" rx="10" fill="#070a16" stroke="#22d3ee" stroke-width="1.5"/>
 
   <!-- Top Terminal Bar -->
   <rect x="25" y="25" width="1150" height="36" rx="9" fill="#0f152b"/>
@@ -41,14 +28,14 @@
   <circle cx="90" cy="43" r="6" fill="#10b981"/>
   <text x="115" y="47" fill="#94a3b8" font-family="Consolas, monospace" font-size="13">ricky@core:~ --executive-profile</text>
 
-  <!-- Glowing Title / Name section -->
+  <!-- Title & Subtitle -->
   <g transform="translate(60, 110)">
     <text x="0" y="0" fill="#22d3ee" font-family="Consolas, monospace" font-size="13" font-weight="700" letter-spacing="3">&gt; ENGINEERING CORE INITIALIZED</text>
-    <text x="0" y="58" fill="url(#textGrad)" font-family="Segoe UI, Inter, sans-serif" font-size="52" font-weight="800" letter-spacing="-1" class="neon-name">Ranadheer Reddy</text>
+    <text x="0" y="58" fill="url(#textGrad)" font-family="Segoe UI, Inter, sans-serif" font-size="52" font-weight="800" letter-spacing="-1">Ranadheer Reddy</text>
     <text x="0" y="98" fill="#cbd5e1" font-family="Consolas, monospace" font-size="15" letter-spacing="1">AI/ML Architecture &amp; Full-Stack Systems Engineering</text>
   </g>
 
-  <!-- Status / Accent Pillar on Right -->
+  <!-- Status Pillar -->
   <g transform="translate(940, 95)">
     <rect width="180" height="150" rx="8" fill="#0b1022" stroke="#a855f7" stroke-opacity="0.4" stroke-width="1"/>
     <text x="20" y="32" fill="#facc15" font-family="Consolas, monospace" font-size="12" font-weight="700">STATUS: ACTIVE</text>
