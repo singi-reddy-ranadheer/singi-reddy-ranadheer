@@ -20,6 +20,24 @@
     "architecture": "FastAPI asynchronous backend connected to PostgreSQL, utilizing Gemini API for automated compliance document parsing and React 19 / Tailwind frontend."
   },
   {
+    "name": "Smart Bus AI",
+    "repo": "smart-bus",
+    "description": "Connected transport platform for live fleet tracking, passenger and driver workflows, predictive ETAs, and route intelligence.",
+    "stack": [
+      "Next.js",
+      "NestJS",
+      "FastAPI",
+      "Supabase",
+      "Turborepo"
+    ],
+    "status": "Building",
+    "featured": true,
+    "priority": 9.5,
+    "problem": "Public transport commuters and fleet operators lack real-time visibility, predictive ETAs, and integrated driver-passenger workflows.",
+    "myPart": "Architected the connected transport monorepo connecting Next.js dashboards, NestJS gateway services, FastAPI microservices, and Supabase.",
+    "architecture": "Turborepo monorepo featuring Next.js frontend, NestJS API gateway, FastAPI routing intelligence services, and Supabase database."
+  },
+  {
     "name": "DeployMind",
     "repo": "DeployMind",
     "description": "Deployment-risk analysis tool powered by persistent memory and structured decision-making.",
@@ -55,8 +73,7 @@
     "priority": 8,
     "problem": "Traditional online learning platforms lack real-time personalized tutoring, adaptive questioning, and voice-enabled interactivity.",
     "myPart": "Architected the full-stack system connecting Next.js frontend with Spring Boot backend services, Supabase database, and Gemini AI tutoring.",
-    "architecture": "Hybrid architecture with Next.js TypeScript frontend, Java 17 Spring Boot backend, Supabase relational data store, and Gemini API integration.",
-    "image": "https://images.unsplash.com/photo-1516321318423-f06f85e504b3?w=800&q=80"
+    "architecture": "Hybrid architecture with Next.js TypeScript frontend, Java 17 Spring Boot backend, Supabase relational data store, and Gemini API integration."
   },
   {
     "name": "PCOS Smart Assistant",
@@ -74,7 +91,6 @@
     "priority": 7,
     "problem": "Access to multilingual PCOS awareness, symptom tracking, and supportive Q&A is limited for regional language speakers.",
     "myPart": "Developed the Flask backend API, integrated OpenRouter multilingual AI responses, and built vanilla JavaScript symptom tracking workflows.",
-    "architecture": "Lightweight Flask API service paired with vanilla JavaScript frontend and Supabase backend, utilizing OpenRouter for multilingual AI chat.",
-    "image": "https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?w=800&q=80"
+    "architecture": "Lightweight Flask API service paired with vanilla JavaScript frontend and Supabase backend, utilizing OpenRouter for multilingual AI chat."
   }
 ]

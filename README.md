@@ -64,7 +64,28 @@ Evidence-first procurement compliance and bid-preparation platform for MSMEs.
 
 ---
 
-### 02 // <a href="https://github.com/singi-reddy-ranadheer/DeployMind">DeployMind</a> &nbsp; `STATUS: Prototype`
+### 02 // <a href="https://github.com/singi-reddy-ranadheer/smart-bus">Smart Bus AI</a> &nbsp; `STATUS: Building`
+
+Connected transport platform for live fleet tracking, passenger and driver workflows, predictive ETAs, and route intelligence.
+
+**Tech Stack:** <code>Next.js</code> &nbsp; <code>NestJS</code> &nbsp; <code>FastAPI</code> &nbsp; <code>Supabase</code> &nbsp; <code>Turborepo</code>
+
+<details>
+<summary><b>System Architecture &amp; Contribution Details</b></summary>
+
+- **Core Problem:** Public transport commuters and fleet operators lack real-time visibility, predictive ETAs, and integrated driver-passenger workflows.
+- **My Contribution:** Architected the connected transport monorepo connecting Next.js dashboards, NestJS gateway services, FastAPI microservices, and Supabase.
+- **Architecture:** Turborepo monorepo featuring Next.js frontend, NestJS API gateway, FastAPI routing intelligence services, and Supabase database.
+
+<p>
+<a href="https://github.com/singi-reddy-ranadheer/smart-bus"><b>REPOSITORY ↗</b></a>
+</p>
+
+</details>
+
+---
+
+### 03 // <a href="https://github.com/singi-reddy-ranadheer/DeployMind">DeployMind</a> &nbsp; `STATUS: Prototype`
 
 Deployment-risk analysis tool powered by persistent memory and structured decision-making.
 
@@ -85,7 +106,7 @@ Deployment-risk analysis tool powered by persistent memory and structured decisi
 
 ---
 
-### 03 // <a href="https://github.com/singi-reddy-ranadheer/LEARNX">LearnX</a> &nbsp; `STATUS: Live`
+### 04 // <a href="https://github.com/singi-reddy-ranadheer/LEARNX">LearnX</a> &nbsp; `STATUS: Live`
 
 Personalized AI learning platform featuring an intelligent tutor, adaptive quizzes, and voice interaction.
 
@@ -106,7 +127,7 @@ Personalized AI learning platform featuring an intelligent tutor, adaptive quizz
 
 ---
 
-### 04 // <a href="https://github.com/singi-reddy-ranadheer/PCOS-AI-WEBPAGE">PCOS Smart Assistant</a> &nbsp; `STATUS: Live`
+### 05 // <a href="https://github.com/singi-reddy-ranadheer/PCOS-AI-WEBPAGE">PCOS Smart Assistant</a> &nbsp; `STATUS: Live`
 
 Multilingual health-awareness and symptom-tracking application with AI-assisted Q&amp;A in English, Telugu, and Hindi.
 
