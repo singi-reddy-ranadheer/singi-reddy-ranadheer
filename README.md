@@ -1,156 +1,129 @@
-<!--
-  RANADHEER REDDY // MIDNIGHT MULTIVERSE
-  Layout: README.template.md | Projects: projects.json
-  Regenerate: python scripts/generate_readme.py
--->
+# ![Ranadheer Reddy](assets/hero-banner.svg)
+
 <p align="center">
-  <img src="assets/multiverse-hero.svg" alt="Ranadheer Reddy — anime, hacking, cars and cosmic tech inspired developer profile" width="100%">
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=16&duration=3500&pause=1000&color=38BDF8&center=true&vCenter=true&width=640&height=32&lines=Building+Intelligent+AI+Agents+%26+Full-Stack+Systems;Exploring+FastAPI,+Next.js,+Python,+TypeScript;Channeling+Multiverse+Energy+%26+Automations;Turning+Ambitious+Ideas+Into+Working+Software" alt="Typing SVG" />
 </p>
 
 <p align="center">
-  <a href="https://github.com/DenverCoder1/readme-typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&amp;weight=600&amp;size=17&amp;duration=2700&amp;pause=750&amp;color=38BDF8&amp;center=true&amp;vCenter=true&amp;width=950&amp;height=48&amp;lines=AI%2FML+%7C+FULL-STACK+DEVELOPER;BLEACH+%C2%B7+BLACK+CLOVER+%C2%B7+JUJUTSU+KAISEN;HACKING+THE+TERMINAL%2C+BUILDING+THE+FUTURE;MARVEL+MULTIVERSE+%7C+AUTOMOTIVE+OBSESSION;BUILD+%C2%B7+LEARN+%C2%B7+SHIP" alt="Animated typing text cycling through my developer and fandom interests">
-  </a>
-</p>
-
-<p align="center">
-  <a href="https://www.linkedin.com/in/ranadheer-reddy-singi"><img src="https://img.shields.io/badge/LINKEDIN-CONNECT-0A66C2?style=for-the-badge&amp;logo=linkedin&amp;logoColor=white" alt="LinkedIn"></a>
-  <a href="https://github.com/singi-reddy-ranadheer"><img src="https://img.shields.io/badge/GITHUB-FOLLOW-171717?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="GitHub"></a>
-  <img src="https://img.shields.io/badge/AI%2FML-BUILDER-7C3AED?style=for-the-badge" alt="AI and ML builder">
-  <img src="https://img.shields.io/badge/MODE-MULTIVERSE-0E7490?style=for-the-badge" alt="Multiverse theme">
+  <a href="https://www.linkedin.com/in/ranadheer-reddy-singi"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="https://github.com/singi-reddy-ranadheer"><img src="https://img.shields.io/badge/GitHub-Follow-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub" /></a>
+  <img src="https://img.shields.io/badge/Focus-AI%2FML_%26_FullStack-7C3AED?style=flat-square&logo=probot&logoColor=white" alt="Focus" />
+  <img src="https://img.shields.io/badge/Status-Building_Products-10B981?style=flat-square&logo=codeforces&logoColor=white" alt="Status" />
 </p>
 
 ---
 
-<h2 align="center"><code>01 // PLAYER PROFILE</code></h2>
+![Telemetry Stream](assets/matrix-banner.svg)
 
-<pre>
-╭─[ RICKY@MULTIVERSE ]─────────────────────────────────────────────────╮
-│                                                                      │
-│  NAME       : Ranadheer Reddy                                        │
-│  CLASS      : CSE (AI &amp; ML) Student · NMREC                          │
-│  BASE       : Hyderabad, India                                       │
-│  MAIN QUEST : AI/ML · Full-stack · Intelligent Systems               │
-│  SIDE QUEST : Anime · Marvel · Cars · Terminal rabbit holes          │
-│  BUILD LOOP : Imagine → Code → Test → Improve                        │
-│                                                                      │
-│  STATUS     : ONLINE // BUILDING SOMETHING                            │
-│                                                                      │
-╰─[ HACK THE PLAN // DRIVE THE DREAM ]─────────────────────────────────╯
-</pre>
+---
 
-I'm a CSE (AI &amp; ML) student who likes building practical software, experimenting with AI, and exploring how systems work. Outside the code editor, I'm into shonen anime, Marvel's cinematic universe, performance cars and all things terminal/hacker aesthetic.
+## 🔮 Who Am I // Digital Identity
 
-<h2 align="center"><code>02 // OFF-DUTY MULTIVERSE</code></h2>
+```bash
+┌─────────────────────────────────────────────────────────────┐
+│ ranadheer@windows-workstation                               │
+│ ----------------------------------------------------------- │
+│ Identity : Computer Science Student & Independent Builder   │
+│ Focus    : AI Agents, LLM Apps, Full-Stack Systems          │
+│ Passions : Anime (Bleach, Black Clover, JJK), Supercars   │
+│ Philosophy: Learn by building, experimenting, and shipping  │
+│ Toolkit  : Python, TypeScript, Java, FastAPI, Next.js       │
+└─────────────────────────────────────────────────────────────┘
+```
 
-<p align="center">
-  <img src="assets/interests-strip.svg" alt="Anime: Bleach, Black Clover and Jujutsu Kaisen; Marvel; terminal and hacking aesthetics; performance cars" width="100%">
-</p>
+I'm an ambitious CSE student and software builder who loves taking ideas from a rough concept to a working product. My interests bridge artificial intelligence, full-stack systems, cybersecurity aesthetics, and high-performance automotive and anime culture. 
 
-<p align="center">
-  <sub>ANIME // BLEACH · BLACK CLOVER · JUJUTSU KAISEN</sub><br>
-  <sub>COMICS // MARVEL &nbsp; · &nbsp; AUTOMOTIVE // PERFORMANCE CARS &nbsp; · &nbsp; TECH // TERMINALS &amp; SYSTEMS</sub>
-</p>
+I don't claim to have decades of corporate experience — I focus on curiosity, relentless experimentation, clean execution, and building tools that matter.
 
-<h2 align="center"><code>03 // PROJECT ARMORY</code></h2>
+---
+
+## ⚡ Core Domains & Interests
+
+<!-- INTERESTS:START -->
+- 🤖 **AI & Agent Systems:** Experimenting with LLM reasoning pipelines, agent architectures, and AI-assisted workflows.
+- ⚡ **Full-Stack Development:** Building practical web applications with Python, TypeScript, FastAPI, React, and Next.js.
+- ⚙️ **Automation & Exploration:** Creating useful scripts, developer utilities, and exploring unconventional tech concepts.
+<!-- INTERESTS:END -->
+
+---
+
+## 🚀 Featured Projects
 
 <!-- PROJECTS:START -->
-<table border="0" cellpadding="12" cellspacing="0" width="100%">
-<tr>
-<td width="50%" valign="top">
-<h3><a href="https://github.com/singi-reddy-ranadheer/Procure-Ai">01 // ProcureAI</a></h3>
-
-<p>Evidence-first procurement and bid-readiness workflows for MSMEs, with document extraction and explainable compliance checks.</p>
-<p><code>FastAPI</code> &nbsp; <code>React</code> &nbsp; <code>TypeScript</code> &nbsp; <code>PostgreSQL</code> &nbsp; <code>Gemini</code></p>
-<p><sub>STATUS // IN DEVELOPMENT</sub></p>
-<p><a href="https://github.com/singi-reddy-ranadheer/Procure-Ai">SOURCE ↗</a></p>
-</td>
-<td width="50%" valign="top">
-<h3><a href="https://github.com/singi-reddy-ranadheer/smart-bus">02 // Smart Bus AI</a></h3>
-
-<p>Connected transport platform for live fleet tracking, passenger and driver workflows, predictive ETAs, and route intelligence.</p>
-<p><code>Next.js</code> &nbsp; <code>NestJS</code> &nbsp; <code>FastAPI</code> &nbsp; <code>Supabase</code> &nbsp; <code>Turborepo</code></p>
-<p><sub>STATUS // BUILDING</sub></p>
-<p><a href="https://github.com/singi-reddy-ranadheer/smart-bus">SOURCE ↗</a></p>
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-<h3><a href="https://github.com/singi-reddy-ranadheer/DeployMind">03 // DeployMind</a></h3>
-
-<p>Deployment-risk analysis that recalls past deployment outcomes and turns them into structured review recommendations.</p>
-<p><code>Python</code> &nbsp; <code>FastAPI</code> &nbsp; <code>Hindsight</code> &nbsp; <code>Jev</code> &nbsp; <code>Groq</code></p>
-<p><sub>STATUS // PROTOTYPE</sub></p>
-<p><a href="https://github.com/singi-reddy-ranadheer/DeployMind">SOURCE ↗</a></p>
-</td>
-<td width="50%" valign="top">
-<h3><a href="https://github.com/singi-reddy-ranadheer/LEARNX">04 // LearnX</a></h3>
-
-<p>Personalized learning platform with an AI tutor, adaptive quizzes, voice interaction, and memory-based conversations.</p>
-<p><code>Next.js</code> &nbsp; <code>TypeScript</code> &nbsp; <code>Spring Boot</code> &nbsp; <code>Supabase</code> &nbsp; <code>Gemini</code></p>
-<p><sub>STATUS // LIVE</sub></p>
-<p><a href="https://github.com/singi-reddy-ranadheer/LEARNX">SOURCE ↗</a> &nbsp; // &nbsp; <a href="https://learnx-web.vercel.app">LIVE DEMO ↗</a></p>
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-<h3><a href="https://github.com/singi-reddy-ranadheer/PCOS-AI-WEBPAGE">05 // PCOS Smart Assistant</a></h3>
-
-<p>Multilingual health-awareness app with symptom tracking, educational insights, and AI-assisted Q&amp;A.</p>
-<p><code>JavaScript</code> &nbsp; <code>Python</code> &nbsp; <code>Flask</code> &nbsp; <code>OpenRouter</code> &nbsp; <code>Supabase</code></p>
-<p><sub>STATUS // LIVE</sub></p>
-<p><a href="https://github.com/singi-reddy-ranadheer/PCOS-AI-WEBPAGE">SOURCE ↗</a> &nbsp; // &nbsp; <a href="https://pcos-ai-webpage.vercel.app">LIVE DEMO ↗</a></p>
-</td>
-<td width="50%"></td>
-</tr>
-</table>
+| Project | What it does | Built with | Status |
+| :--- | :--- | :--- | :--- |
+| [**ProcureAI**](https://github.com/singi-reddy-ranadheer/Procure-Ai) | Evidence-first procurement and bid-readiness workflows for MSMEs, with document extraction and explainable compliance checks. | `FastAPI` · `React` · `TypeScript` · `PostgreSQL` · `Gemini` | In development |
+| [**Smart Bus AI**](https://github.com/singi-reddy-ranadheer/smart-bus) | Connected transport platform for live fleet tracking, passenger and driver workflows, predictive ETAs, and route intelligence. | `Next.js` · `NestJS` · `FastAPI` · `Supabase` · `Turborepo` | Building |
+| [**DeployMind**](https://github.com/singi-reddy-ranadheer/DeployMind) | Deployment-risk analysis that recalls past deployment outcomes and turns them into structured review recommendations. | `Python` · `FastAPI` · `Hindsight` · `Jev` · `Groq` | Prototype |
+| [**LearnX**](https://github.com/singi-reddy-ranadheer/LEARNX) | Personalized learning platform with an AI tutor, adaptive quizzes, voice interaction, and memory-based conversations. | `Next.js` · `TypeScript` · `Spring Boot` · `Supabase` · `Gemini` | Live<br>[Live demo](https://learnx-web.vercel.app) |
+| [**PCOS Smart Assistant**](https://github.com/singi-reddy-ranadheer/PCOS-AI-WEBPAGE) | Multilingual health-awareness app with symptom tracking, educational insights, and AI-assisted Q&A. | `JavaScript` · `Python` · `Flask` · `OpenRouter` · `Supabase` | Live<br>[Live demo](https://pcos-ai-webpage.vercel.app) |
 <!-- PROJECTS:END -->
 
-<p align="center"><sub>PROJECT REGISTRY // Edit projects.json to add, feature, hide or reorder projects. Cards regenerate automatically.</sub></p>
+---
 
-<h2 align="center"><code>04 // MATRIX CONTRIBUTION FEED</code></h2>
-
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./dist/matrix-stream-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="./dist/matrix-stream.svg">
-    <img src="./dist/matrix-stream.svg" width="100%" alt="Animated Matrix contribution art">
-  </picture>
-</p>
-
-<h2 align="center"><code>05 // CONTRIBUTION ARCADE</code></h2>
+## 🛠️ Working Toolkit
 
 <p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./dist/contribution-arcade-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="./dist/contribution-arcade.svg">
-    <img src="./dist/contribution-arcade.svg" width="100%" alt="Animated contribution snake">
-  </picture>
+  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
+  <img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white" alt="Java" />
+  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" />
+  <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React" />
+  <img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white" alt="Next.js" />
+  <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" alt="FastAPI" />
+  <img src="https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white" alt="Spring Boot" />
+  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL" />
+  <img src="https://img.shields.io/badge/Supabase-3FCF8E?style=flat-square&logo=supabase&logoColor=white" alt="Supabase" />
+  <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Docker" />
+  <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" alt="Git" />
+  <img src="https://img.shields.io/badge/Gemini_API-4285F4?style=flat-square&logo=google&logoColor=white" alt="Gemini" />
 </p>
 
-<h2 align="center"><code>06 // TECH LOADOUT</code></h2>
+---
+
+## 🏎️ Experience & Track Record
+
+<!-- EXPERIENCE:START -->
+_No experience entries listed._
+<!-- EXPERIENCE:END -->
+
+---
+
+## ⛩️ Milestones & Special Focus
+
+<!-- CERTIFICATIONS:START -->
+_No certifications or milestones listed._
+<!-- CERTIFICATIONS:END -->
+
+---
+
+## 🏆 Achievements & Explorations
+
+<!-- ACHIEVEMENTS:START -->
+_No certifications or milestones listed._
+<!-- ACHIEVEMENTS:END -->
+
+---
+
+## 📊 GitHub Metrics & Activity
 
 <p align="center">
-  <img src="https://img.shields.io/badge/PYTHON-3776AB?style=flat-square&amp;logo=python&amp;logoColor=white" alt="Python">
-  <img src="https://img.shields.io/badge/JAVA-ED8B00?style=flat-square&amp;logo=openjdk&amp;logoColor=white" alt="Java">
-  <img src="https://img.shields.io/badge/TYPESCRIPT-3178C6?style=flat-square&amp;logo=typescript&amp;logoColor=white" alt="TypeScript">
-  <img src="https://img.shields.io/badge/REACT-20232A?style=flat-square&amp;logo=react&amp;logoColor=61DAFB" alt="React">
-  <img src="https://img.shields.io/badge/NEXT.JS-000000?style=flat-square&amp;logo=nextdotjs&amp;logoColor=white" alt="Next.js">
-  <img src="https://img.shields.io/badge/FASTAPI-009688?style=flat-square&amp;logo=fastapi&amp;logoColor=white" alt="FastAPI">
-  <img src="https://img.shields.io/badge/SPRING_BOOT-6DB33F?style=flat-square&amp;logo=springboot&amp;logoColor=white" alt="Spring Boot">
-  <img src="https://img.shields.io/badge/POSTGRESQL-4169E1?style=flat-square&amp;logo=postgresql&amp;logoColor=white" alt="PostgreSQL">
-  <img src="https://img.shields.io/badge/SUPABASE-3FCF8E?style=flat-square&amp;logo=supabase&amp;logoColor=white" alt="Supabase">
-  <img src="https://img.shields.io/badge/DOCKER-2496ED?style=flat-square&amp;logo=docker&amp;logoColor=white" alt="Docker">
-  <img src="https://img.shields.io/badge/GITHUB_ACTIONS-2088FF?style=flat-square&amp;logo=githubactions&amp;logoColor=white" alt="GitHub Actions">
+  <img src="https://github-readme-stats.vercel.app/api?username=singi-reddy-ranadheer&show_icons=true&theme=tokyonight&hide_border=true&bg_color=050814&title_color=38BDF8&icon_color=A855F7&text_color=CBD5E1" alt="GitHub Stats" width="48%" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=singi-reddy-ranadheer&layout=compact&theme=tokyonight&hide_border=true&bg_color=050814&title_color=38BDF8&text_color=CBD5E1" alt="Top Languages" width="48%" />
 </p>
-
-<h2 align="center"><code>07 // CONNECT</code></h2>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/ranadheer-reddy-singi">LINKEDIN</a>
-  &nbsp; // &nbsp;
-  <a href="https://github.com/singi-reddy-ranadheer">GITHUB</a>
+  <img src="https://github-readme-streak-stats.herokuapp.com?user=singi-reddy-ranadheer&theme=tokyonight&hide_border=true&background=050814&ring=38BDF8&fire=A855F7&currStreakNum=10B981" alt="GitHub Streak" width="100%" />
 </p>
 
-<p align="center"><sub>Open to internships and collaborative projects in AI/ML and software development.</sub></p>
-<p align="center"><sub>ANIMATION SOURCES // <a href="ANIMATIONS.md">DOCUMENTATION</a></sub></p>
+---
+
+## 🌐 Connect & Collaborate
+
+- **LinkedIn:** [ranadheer-reddy-singi](https://www.linkedin.com/in/ranadheer-reddy-singi)
+- **GitHub:** [@singi-reddy-ranadheer](https://github.com/singi-reddy-ranadheer)
+
+<p align="center"><sub>Open to internships, hackathons, and collaborative projects in AI/ML and software engineering.</sub></p>
+
+---
+
+<p align="center"><sub>Want to add a project, experience, or milestone? Edit <code>projects.json</code> or files in <code>data/</code> — the profile updates automatically.</sub></p>

@@ -1,29 +1,22 @@
-name: Refresh animated profile
+name: Update profile README
 
 on:
   push:
     branches: [main]
     paths:
       - "projects.json"
+      - "data/**"
       - "README.template.md"
       - "scripts/generate_readme.py"
-      - "assets/multiverse-hero.svg"
-      - "assets/interests-strip.svg"
-      - "readme-arcade.config.json"
       - ".github/workflows/update-profile.yml"
-  schedule:
-    - cron: "17 1 * * *"
   workflow_dispatch:
 
 permissions:
   contents: write
 
-concurrency:
-  group: profile-render-${{ github.ref }}
-  cancel-in-progress: false
-
 jobs:
-  render:
+  generate:
+    if: github.actor != 'github-actions[bot]'
     runs-on: ubuntu-latest
     steps:
       - name: Check out profile repository
@@ -34,35 +27,17 @@ jobs:
         with:
           python-version: "3.x"
 
-      - name: Regenerate profile from projects.json
+      - name: Generate README
         run: python scripts/generate_readme.py
 
-      - name: Render Matrix contribution animation
-        uses: ECD5A/README-Arcade@5bceec30a4141524528c3ad8e4710017c359824a
-        with:
-          user: singi-reddy-ranadheer
-          mode: matrix
-          speed: normal
-          output-dir: dist
-          base-name: matrix-stream
-
-      - name: Render contribution snake animation
-        uses: ECD5A/README-Arcade@5bceec30a4141524528c3ad8e4710017c359824a
-        with:
-          user: singi-reddy-ranadheer
-          mode: snake
-          speed: normal
-          output-dir: dist
-          base-name: contribution-arcade
-
-      - name: Commit generated README and animations
+      - name: Commit updated README
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add README.md dist/
+          git add README.md README.template.md data/ assets/
           if git diff --cached --quiet; then
-            echo "Profile and animation assets are already up to date."
+            echo "No changes to commit."
             exit 0
           fi
-          git commit -m "chore: refresh animated profile assets [skip ci]"
+          git commit -m "chore: update profile data and graphics [skip ci]"
           git push

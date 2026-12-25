@@ -1,0 +1,17 @@
+[
+  {
+    "title": "AI & Agent Systems",
+    "description": "Experimenting with LLM reasoning pipelines, agent architectures, and AI-assisted workflows.",
+    "icon": "🤖"
+  },
+  {
+    "title": "Full-Stack Development",
+    "description": "Building practical web applications with Python, TypeScript, FastAPI, React, and Next.js.",
+    "icon": "⚡"
+  },
+  {
+    "title": "Automation & Exploration",
+    "description": "Creating useful scripts, developer utilities, and exploring unconventional tech concepts.",
+    "icon": "⚙️"
+  }
+]
