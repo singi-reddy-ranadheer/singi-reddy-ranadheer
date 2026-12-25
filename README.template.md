@@ -1,108 +1,71 @@
-# RANADHEER REDDY // AI & ML DEVELOPER PORTFOLIO
+# Ranadheer Reddy
 
 <p align="center">
-  <b>B.TECH AI &amp; ML (3RD YEAR) · HYDERABAD</b><br>
-  <sub>AI/ML Architecture · Backend Engineering · Full-Stack Systems</sub>
+  <b>B.Tech Computer Science (AI & ML), 3rd Year · Hyderabad, India</b><br>
+  <sub>Building backend architectures, full-stack web systems, and practical AI applications.</sub>
 </p>
 
 <p align="center">
   <a href="https://www.linkedin.com/in/ranadheer-reddy-singi/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
   <a href="https://github.com/singi-reddy-ranadheer"><img src="https://img.shields.io/badge/GitHub-Profile-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub"></a>
   <a href="https://leetcode.com/u/y7EGE6hhXD/"><img src="https://img.shields.io/badge/LeetCode-Profile-FFA116?style=flat-square&logo=leetcode&logoColor=white" alt="LeetCode"></a>
-  <img src="https://img.shields.io/badge/Focus-AI%2FML_%26_Backend-7C3AED?style=flat-square&logo=probot&logoColor=white" alt="Focus">
 </p>
 
 <p align="center">
   <a href="https://github.com/DenverCoder1/readme-typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=16&duration=3000&pause=800&color=22D3EE&center=true&vCenter=true&width=850&height=36&lines=Building+Scalable+AI%2FML+Architectures+%26+Backend+Systems;Designing+High-Performance+Full-Stack+Applications;Engineering+Intelligent+Agents+%26+Automation" alt="Animated typing text">
+    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=15&duration=3000&pause=800&color=38BDF8&center=true&vCenter=true&width=800&height=36&lines=AI%2FML+Systems+%26+Backend+Engineering;FastAPI,+Spring+Boot,+Next.js+%26+PostgreSQL;Turning+Technical+Challenges+Into+Working+Software" alt="Animated typing text">
   </a>
 </p>
 
 ---
 
-## 💻 01 // EXECUTIVE SUMMARY
+## About Me
 
-```bash
-┌─────────────────────────────────────────────────────────────┐
-│ ricky@core:~$ cat executive_summary.json                    │
-│ ----------------------------------------------------------- │
-│ {                                                           │
-│   "engineer": "Ranadheer Reddy",                           │
-│   "education": "B.Tech Computer Science (AI & ML)",         │
-│   "core_competencies": ["AI/ML Systems", "Backend APIs"],   │
-│   "architecture_focus": ["FastAPI", "Spring Boot", "Docker"],│
-│   "execution": "Rigorous design, clean code, reliable delivery"│
-│ }                                                           │
-└─────────────────────────────────────────────────────────────┘
-```
-
-I am an engineering undergraduate specializing in Artificial Intelligence, Machine Learning, and backend architecture. My work focuses on designing high-performance backend services, integrating LLM reasoning pipelines, and building production-grade full-stack software systems with rigorous engineering standards.
+I am a 3rd-year B.Tech student in Computer Science (AI & ML). My focus is straightforward: writing clean code, structuring reliable backend APIs, integrating AI capabilities where they genuinely add value, and building full-stack applications from scratch. No fluff, no fake enterprise titles—just engineering execution.
 
 ---
 
-## 🚀 02 // FEATURED PROJECTS
+## Featured Projects
 
 <!-- PROJECTS:START -->
 <!-- PROJECTS:END -->
 
 ---
 
-## 🛠️ 03 // TECHNICAL SKILLS & ARCHITECTURE
+## Technical Stack
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
-  <img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white" alt="Java" />
-  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" />
-  <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React" />
-  <img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white" alt="Next.js" />
-  <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" alt="FastAPI" />
-  <img src="https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white" alt="Spring Boot" />
-  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL" />
-  <img src="https://img.shields.io/badge/Supabase-3FCF8E?style=flat-square&logo=supabase&logoColor=white" alt="Supabase" />
-  <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Docker" />
-  <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" alt="Git" />
-  <img src="https://img.shields.io/badge/Gemini_API-4285F4?style=flat-square&logo=google&logoColor=white" alt="Gemini" />
-</p>
+- **Languages:** Python, Java, TypeScript, JavaScript, SQL, Bash
+- **Backend & APIs:** FastAPI, Spring Boot, NestJS, Flask
+- **Frontend:** Next.js, React 19, TypeScript, Tailwind CSS
+- **Databases & Infra:** PostgreSQL, Supabase, Docker, Turborepo
+- **AI & LLM Tooling:** Gemini API, Groq, OpenRouter, Hindsight
 
 ---
 
-## 🔗 04 // PROFESSIONAL NETWORK & PROFILES
+## Professional Profiles & Links
 
-### Professional Networks
 - **LinkedIn:** [ranadheer-reddy-singi](https://www.linkedin.com/in/ranadheer-reddy-singi/)
 - **GitHub:** [@singi-reddy-ranadheer](https://github.com/singi-reddy-ranadheer)
-
-### Cloud & Developer Ecosystem
 - **AWS Builder Center:** [ranadheerreddy](https://builder.aws.com/community/@ranadheerreddy)
-
-### Competitive Programming & Problem Solving
 - **LeetCode:** [y7EGE6hhXD](https://leetcode.com/u/y7EGE6hhXD/)
 - **HackerRank:** [24b61a66c4](https://www.hackerrank.com/profile/24b61a66c4)
-
-### AI & Machine Learning
 - **Kaggle:** [sranadheerreddy16](https://www.kaggle.com/sranadheerreddy16)
-
-### Credentials & Certifications
 - **Microsoft Learn:** [rickyreddy-1014](https://learn.microsoft.com/en-us/users/rickyreddy-1014/)
 - **Google Cloud Skills:** [Public Profile](https://www.skills.google/public_profiles/5eca1193-af55-4ba1-9110-5c3d8151c38c)
 - **Credly:** [singi-reddy-ranadheer-reddy](https://www.credly.com/users/singi-reddy-ranadheer-reddy)
 
 ---
 
-## 📈 05 // GITHUB STATISTICS & METRICS
+## GitHub Statistics
 
 <details>
-<summary><b>View GitHub Contribution Stats &amp; Streak</b></summary>
+<summary><b>View Contribution Stats &amp; Streak</b></summary>
 <br>
 <p align="center">
-  <img src="https://github-stats-extended.vercel.app/api?username=singi-reddy-ranadheer&show_icons=true&theme=tokyonight&hide_border=true&bg_color=050711&title_color=22D3EE&icon_color=A855F7&text_color=CBD5E1" alt="GitHub Stats" width="48%" />
-  <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=singi-reddy-ranadheer&layout=compact&theme=tokyonight&hide_border=true&bg_color=050814&title_color=22D3EE&text_color=CBD5E1" alt="Top Languages" width="48%" />
+  <img src="https://github-stats-extended.vercel.app/api?username=singi-reddy-ranadheer&show_icons=true&theme=tokyonight&hide_border=true&bg_color=050711&title_color=38BDF8&icon_color=A855F7&text_color=CBD5E1" alt="GitHub Stats" width="48%" />
+  <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=singi-reddy-ranadheer&layout=compact&theme=tokyonight&hide_border=true&bg_color=050814&title_color=38BDF8&text_color=CBD5E1" alt="Top Languages" width="48%" />
 </p>
 <p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com?user=singi-reddy-ranadheer&theme=tokyonight&hide_border=true&background=050711&ring=22D3EE&fire=A855F7&currStreakNum=10B981" alt="GitHub Streak" width="100%" />
+  <img src="https://github-readme-streak-stats.herokuapp.com?user=singi-reddy-ranadheer&theme=tokyonight&hide_border=true&background=050711&ring=38BDF8&fire=A855F7&currStreakNum=10B981" alt="GitHub Streak" width="100%" />
 </p>
 </details>
-
----
-
-<p align="center"><sub>Want to add a project? Edit <code>projects.json</code> — the profile updates automatically.</sub></p>
