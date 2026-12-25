@@ -52,6 +52,9 @@ def validate_projects(raw: object) -> list[dict]:
             "repo": required_text(item.get("repo"), "repo", index),
             "description": required_text(item.get("description"), "description", index),
             "status": required_text(item.get("status"), "status", index),
+            "problem": required_text(item.get("problem", "Solving practical challenges in software systems."), "problem", index),
+            "myPart": required_text(item.get("myPart", "Architected and implemented core system modules."), "myPart", index),
+            "architecture": required_text(item.get("architecture", "Modern robust stack."), "architecture", index),
         }
 
         if not REPO_PATTERN.fullmatch(project["repo"]):
@@ -95,55 +98,47 @@ def render_projects(projects: list[dict]) -> str:
     visible.sort(key=lambda item: (-item[1]["priority"], item[0]))
 
     if not visible:
-        return '<p align="center"><sub>NO FEATURED PROJECTS // Add one in projects.json</sub></p>'
+        return '_Projects coming soon._'
 
-    cells: list[str] = []
+    cards: list[str] = []
     for number, (_, project) in enumerate(visible, start=1):
         repo = project["repo"]
         repo_path = repo if "/" in repo else f"{USERNAME}/{repo}"
         repo_url = f"https://github.com/{repo_path}"
         name = html.escape(project["name"], quote=True)
         description = html.escape(project["description"], quote=True)
-        status = html.escape(project["status"].upper(), quote=True)
-        stack = " &nbsp; ".join(
+        status = html.escape(project["status"], quote=True)
+        problem = html.escape(project["problem"], quote=True)
+        my_part = html.escape(project["myPart"], quote=True)
+        architecture = html.escape(project["architecture"], quote=True)
+
+        stack_badges = " &nbsp; ".join(
             f"<code>{html.escape(value, quote=True)}</code>"
             for value in project["stack"]
         )
 
-        preview = ""
-        if project["image"]:
-            image_url = html.escape(project["image"], quote=True)
-            preview = (
-                f'<p><a href="{repo_url}"><img src="{image_url}" '
-                f'alt="{name} preview" width="100%"></a></p>'
-            )
-
-        links = [f'<a href="{repo_url}">SOURCE ↗</a>']
+        demo_link_html = ""
         if project["demo"]:
             demo_url = html.escape(project["demo"], quote=True)
-            links.append(f'<a href="{demo_url}">LIVE DEMO ↗</a>')
+            demo_link_html = f' &nbsp;//&nbsp; <a href="{demo_url}"><b>LIVE DEMO ↗</b></a>'
 
-        cells.append(
-            f'<td width="50%" valign="top">\n'
-            f'<h3><a href="{repo_url}">{number:02d} // {name}</a></h3>\n'
-            f'{preview}\n'
-            f'<p>{description}</p>\n'
-            f'<p>{stack}</p>\n'
-            f'<p><sub>STATUS // {status}</sub></p>\n'
-            f'<p>{" &nbsp; // &nbsp; ".join(links)}</p>\n'
-            f'</td>'
+        cards.append(
+            f"### {number:02d} // <a href=\"{repo_url}\">{name}</a> &nbsp; `STATUS: {status}`\n\n"
+            f"{description}\n\n"
+            f"**Tech Stack:** {stack_badges}\n\n"
+            f"<details>\n"
+            f"<summary><b>System Architecture &amp; Contribution Details</b></summary>\n\n"
+            f"- **Core Problem:** {problem}\n"
+            f"- **My Contribution:** {my_part}\n"
+            f"- **Architecture:** {architecture}\n\n"
+            f"<p>\n"
+            f"<a href=\"{repo_url}\"><b>REPOSITORY ↗</b></a>{demo_link_html}\n"
+            f"</p>\n\n"
+            f"</details>\n"
+            f"\n---"
         )
 
-    rows = []
-    for index in range(0, len(cells), 2):
-        right = cells[index + 1] if index + 1 < len(cells) else '<td width="50%"></td>'
-        rows.append(f'<tr>\n{cells[index]}\n{right}\n</tr>')
-
-    return (
-        '<table border="0" cellpadding="12" cellspacing="0" width="100%">\n'
-        + "\n".join(rows)
-        + "\n</table>"
-    )
+    return "\n\n".join(cards)
 
 
 def main() -> None:
