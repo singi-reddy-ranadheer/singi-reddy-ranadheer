@@ -1,4 +1,4 @@
-name: Update profile README
+name: Refresh animated profile
 
 on:
   push:
@@ -7,15 +7,22 @@ on:
       - "projects.json"
       - "README.template.md"
       - "scripts/generate_readme.py"
+      - "assets/terminal-hero.svg"
+      - "readme-arcade.config.json"
       - ".github/workflows/update-profile.yml"
+  schedule:
+    - cron: "17 1 * * *"
   workflow_dispatch:
 
 permissions:
   contents: write
 
+concurrency:
+  group: profile-render-${{ github.ref }}
+  cancel-in-progress: false
+
 jobs:
-  generate:
-    if: github.actor != 'github-actions[bot]'
+  render:
     runs-on: ubuntu-latest
     steps:
       - name: Check out profile repository
@@ -26,18 +33,35 @@ jobs:
         with:
           python-version: "3.x"
 
-      - name: Generate README
+      - name: Regenerate profile from projects.json
         run: python scripts/generate_readme.py
 
-      - name: Commit updated README
-        run: |
-          if git diff --quiet -- README.md; then
-            echo "README is already up to date."
-            exit 0
-          fi
+      - name: Render Matrix contribution animation
+        uses: ECD5A/README-Arcade@5bceec30a4141524528c3ad8e4710017c359824a
+        with:
+          user: singi-reddy-ranadheer
+          mode: matrix
+          speed: normal
+          output-dir: dist
+          base-name: matrix-stream
 
+      - name: Render contribution snake animation
+        uses: ECD5A/README-Arcade@5bceec30a4141524528c3ad8e4710017c359824a
+        with:
+          user: singi-reddy-ranadheer
+          mode: snake
+          speed: normal
+          output-dir: dist
+          base-name: contribution-arcade
+
+      - name: Commit generated README and animations
+        run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add README.md
-          git commit -m "chore: refresh profile project list"
+          git add README.md dist/
+          if git diff --cached --quiet; then
+            echo "Profile and animation assets are already up to date."
+            exit 0
+          fi
+          git commit -m "chore: refresh animated profile assets [skip ci]"
           git push
