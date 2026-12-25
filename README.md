@@ -88,7 +88,7 @@ I'm a CSE (AI &amp; ML) student interested in building useful products with AI, 
 <p><sub>STATUS // LIVE</sub></p>
 <p><a href="https://github.com/singi-reddy-ranadheer/PCOS-AI-WEBPAGE">SOURCE ↗</a> &nbsp; // &nbsp; <a href="https://pcos-ai-webpage.vercel.app">LIVE DEMO ↗</a></p>
 </td>
-<td width="50%" valign="top"></td>
+<td width="50%"></td>
 </tr>
 </table>
 <!-- PROJECTS:END -->
