@@ -1,0 +1,91 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="470" viewBox="0 0 1200 470" role="img" aria-labelledby="title desc">
+<title id="title">Ranadheer Reddy — Midnight Multiverse</title>
+<desc id="desc">Original animated cyberpunk profile art combining an anime-inspired energy blade, magic grimoire, cosmic power core, hacking terminal and a futuristic performance car.</desc>
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#050711"/><stop offset=".55" stop-color="#101126"/><stop offset="1" stop-color="#071a24"/></linearGradient>
+  <linearGradient id="cyan" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#22d3ee"/><stop offset=".5" stop-color="#60a5fa"/><stop offset="1" stop-color="#a78bfa"/></linearGradient>
+  <linearGradient id="blade" x1="0" y1="1" x2="1" y2="0"><stop stop-color="#e0f2fe" stop-opacity="0"/><stop offset=".45" stop-color="#38bdf8"/><stop offset="1" stop-color="#f0f9ff"/></linearGradient>
+  <linearGradient id="carPaint" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#64748b"/><stop offset=".45" stop-color="#263449"/><stop offset="1" stop-color="#090f1e"/></linearGradient>
+  <radialGradient id="violetGlow"><stop stop-color="#a855f7" stop-opacity=".42"/><stop offset="1" stop-color="#a855f7" stop-opacity="0"/></radialGradient>
+  <radialGradient id="blueGlow"><stop stop-color="#0ea5e9" stop-opacity=".30"/><stop offset="1" stop-color="#0ea5e9" stop-opacity="0"/></radialGradient>
+  <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#94a3b8" stroke-opacity=".08"/></pattern>
+  <filter id="glow" x="-80%" y="-80%" width="260%" height="260%"><feGaussianBlur stdDeviation="5" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+</defs>
+<rect width="1200" height="470" rx="20" fill="url(#bg)"/>
+<rect width="1200" height="470" rx="20" fill="url(#grid)"/>
+<circle cx="910" cy="180" r="300" fill="url(#violetGlow)"/>
+<circle cx="1100" cy="370" r="260" fill="url(#blueGlow)"/>
+<!-- moving stars / particles -->
+<g fill="#bae6fd">
+  <circle cx="690" cy="65" r="2"><animate attributeName="opacity" values=".15;1;.15" dur="3.2s" repeatCount="indefinite"/></circle>
+  <circle cx="840" cy="45" r="1.5"><animate attributeName="cy" values="45;56;45" dur="4.8s" repeatCount="indefinite"/></circle>
+  <circle cx="1140" cy="100" r="2"><animate attributeName="opacity" values="1;.2;1" dur="4s" repeatCount="indefinite"/></circle>
+  <circle cx="740" cy="210" r="1.5"><animate attributeName="cy" values="210;195;210" dur="5s" repeatCount="indefinite"/></circle>
+  <circle cx="1030" cy="260" r="1.6"><animate attributeName="opacity" values=".2;1;.2" dur="2.8s" repeatCount="indefinite"/></circle>
+</g>
+<!-- header -->
+<text x="60" y="52" fill="#67e8f9" font-family="ui-monospace,Consolas,monospace" font-size="13" letter-spacing="4">RICKY.EXE  //  MIDNIGHT MULTIVERSE</text>
+<text x="58" y="132" fill="#f8fafc" font-family="ui-monospace,Consolas,monospace" font-size="60" font-weight="800" letter-spacing="-3">RANADHEER</text>
+<text x="62" y="183" fill="url(#cyan)" font-family="ui-monospace,Consolas,monospace" font-size="36" font-weight="700" letter-spacing="7">REDDY</text>
+<text x="62" y="216" fill="#a5b4fc" font-family="ui-monospace,Consolas,monospace" font-size="14" letter-spacing="2">CODE // ANIME // CARS // COSMIC TECH</text>
+<!-- command prompt -->
+<rect x="58" y="250" width="570" height="164" rx="11" fill="#070d1a" fill-opacity=".94" stroke="#334155" stroke-width="1.2"/>
+<path d="M58 282H628" stroke="#334155"/>
+<circle cx="78" cy="266" r="4" fill="#fb7185"/><circle cx="94" cy="266" r="4" fill="#fbbf24"/><circle cx="110" cy="266" r="4" fill="#34d399"/>
+<text x="132" y="271" fill="#64748b" font-family="ui-monospace,Consolas,monospace" font-size="11">ricky@multiverse: ~</text>
+<text x="82" y="311" fill="#34d399" font-family="ui-monospace,Consolas,monospace" font-size="13">$ whoami</text>
+<text x="172" y="311" fill="#e2e8f0" font-family="ui-monospace,Consolas,monospace" font-size="13">CSE (AI &amp; ML) // NMREC // HYDERABAD</text>
+<text x="82" y="339" fill="#34d399" font-family="ui-monospace,Consolas,monospace" font-size="13">$ interests --all</text>
+<text x="235" y="339" fill="#c4b5fd" font-family="ui-monospace,Consolas,monospace" font-size="12">ANIME / MARVEL / AUTOMOTIVE / HACKING</text>
+<text x="82" y="367" fill="#34d399" font-family="ui-monospace,Consolas,monospace" font-size="13">$ current_mode</text>
+<text x="215" y="367" fill="#67e8f9" font-family="ui-monospace,Consolas,monospace" font-size="13">BUILD // LEARN // SHIP</text>
+<rect x="384" y="354" width="8" height="17" fill="#38bdf8"><animate attributeName="opacity" values="1;0;1" dur="1s" repeatCount="indefinite"/></rect>
+<text x="82" y="395" fill="#64748b" font-family="ui-monospace,Consolas,monospace" font-size="10" letter-spacing="1">[ SYSTEM ONLINE ] [ PORTFOLIO LINK ESTABLISHED ]</text>
+<!-- energy blade / anime motif, original abstract shape -->
+<g transform="translate(720 110) rotate(18)">
+  <path d="M0 225L24 5Q28 -14 34 5L58 225L43 244L15 244Z" fill="#dbeafe" fill-opacity=".09" stroke="#7dd3fc" stroke-width="1.5"/>
+  <path d="M28 8L29 222" stroke="url(#blade)" stroke-width="4" filter="url(#glow)"/>
+  <path d="M4 206L52 206M10 225L47 225" stroke="#a78bfa" stroke-width="7" stroke-linecap="round"/>
+  <path d="M28 8L29 222" stroke="#fff" stroke-opacity=".7" stroke-width="1"/>
+  <path d="M28 0L28 -85" stroke="#67e8f9" stroke-opacity=".5" stroke-width="2" stroke-dasharray="8 9"><animate attributeName="stroke-dashoffset" values="0;-34" dur="1.8s" repeatCount="indefinite"/></path>
+</g>
+<!-- floating grimoire -->
+<g transform="translate(820 98) rotate(-12 58 65)">
+  <rect x="6" y="8" width="102" height="132" rx="7" fill="#10251f" stroke="#4ade80" stroke-opacity=".8" stroke-width="2"/>
+  <path d="M20 20Q58 12 96 20V125Q58 116 20 125Z" fill="#172f28" stroke="#86efac" stroke-opacity=".5"/>
+  <path d="M58 18V128M28 38L50 32M67 34L89 39M28 105L50 110M67 110L88 104" stroke="#d9f99d" stroke-opacity=".6"/>
+  <path d="M58 45L68 64L58 84L48 64Z" fill="none" stroke="#fef08a" stroke-width="2"/>
+  <circle cx="58" cy="64" r="25" fill="none" stroke="#86efac" stroke-opacity=".55" stroke-dasharray="3 5"><animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="18s" repeatCount="indefinite"/></circle>
+  <path d="M58 3V-12M58 151V137" stroke="#86efac" stroke-width="2"/>
+  <animateTransform attributeName="transform" type="rotate" values="-12; -8; -12" dur="6s" repeatCount="indefinite"/>
+</g>
+<!-- cosmic tech core, generic original, not a franchise logo -->
+<g transform="translate(1060 155)">
+  <circle r="83" fill="none" stroke="#60a5fa" stroke-opacity=".22" stroke-width="1"/>
+  <circle r="68" fill="none" stroke="#f59e0b" stroke-opacity=".6" stroke-width="2" stroke-dasharray="4 9"><animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="24s" repeatCount="indefinite"/></circle>
+  <circle r="48" fill="#7c2d12" fill-opacity=".12" stroke="#fb7185" stroke-opacity=".6" stroke-width="2"/>
+  <circle r="30" fill="none" stroke="#7dd3fc" stroke-width="2" stroke-opacity=".8"><animate attributeName="r" values="26;34;26" dur="3.4s" repeatCount="indefinite"/></circle>
+  <path d="M0 -26L9 -9L27 0L9 9L0 27L-9 9L-27 0L-9 -9Z" fill="#38bdf8" fill-opacity=".2" stroke="#bae6fd" stroke-width="1.5" filter="url(#glow)"/>
+  <circle r="6" fill="#fff" filter="url(#glow)"/>
+  <circle cx="68" cy="0" r="5" fill="#fbbf24"><animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="7s" repeatCount="indefinite"/></circle>
+</g>
+<!-- fast car silhouette -->
+<g transform="translate(670 315)">
+  <path d="M22 64L55 43L111 34L160 5Q176 -5 204 0L282 15L345 22Q368 28 388 52L435 65L454 83L449 103L18 103L7 88Z" fill="url(#carPaint)" stroke="#93c5fd" stroke-width="2"/>
+  <path d="M127 34L175 9Q185 4 205 7L268 20L285 37Z" fill="#0b1c32" stroke="#38bdf8" stroke-opacity=".6"/>
+  <path d="M298 40L335 35L368 57L302 55Z" fill="#0b1c32" stroke="#38bdf8" stroke-opacity=".5"/>
+  <path d="M23 66L74 57L113 59L90 67Z" fill="#fb7185" filter="url(#glow)"/>
+  <path d="M400 61L439 72L447 82L405 80Z" fill="#f97316" filter="url(#glow)"/>
+  <path d="M34 102Q38 62 80 62Q122 62 127 102M325 102Q330 62 372 62Q414 62 420 102" fill="#050711" stroke="#94a3b8" stroke-width="5"/>
+  <circle cx="81" cy="101" r="22" fill="#0b1020" stroke="#64748b" stroke-width="4"/>
+  <circle cx="81" cy="101" r="9" fill="#38bdf8" fill-opacity=".55"/>
+  <circle cx="372" cy="101" r="22" fill="#0b1020" stroke="#64748b" stroke-width="4"/>
+  <circle cx="372" cy="101" r="9" fill="#a78bfa" fill-opacity=".65"/>
+  <path d="M20 86H-65M22 95H-105" stroke="#38bdf8" stroke-width="2" stroke-linecap="round" stroke-opacity=".6">
+    <animate attributeName="stroke-dasharray" values="1 18;12 8;1 18" dur="2.2s" repeatCount="indefinite"/>
+  </path>
+  <path d="M450 86H510M450 95H550" stroke="#fb7185" stroke-width="2" stroke-linecap="round" stroke-opacity=".65"><animate attributeName="opacity" values=".2;1;.2" dur="1.6s" repeatCount="indefinite"/></path>
+</g>
+<path d="M650 447H1150" stroke="url(#cyan)" stroke-opacity=".4" stroke-width="1"/>
+<text x="1190" y="452" text-anchor="end" fill="#94a3b8" font-family="ui-monospace,Consolas,monospace" font-size="10" letter-spacing="2">ANIME • HACKING • MARVEL • CARS</text>
+</svg>
