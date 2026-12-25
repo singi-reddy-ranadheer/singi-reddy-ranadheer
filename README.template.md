@@ -1,16 +1,8 @@
-<!--
-  RANADHEER REDDY // EXECUTIVE DEVELOPER PORTFOLIO
-  Layout: README.template.md | Projects: projects.json
-  Regenerate: python scripts/generate_readme.py
--->
-<p align="center">
-  <img src="https://raw.githubusercontent.com/singi-reddy-ranadheer/singi-reddy-ranadheer/main/assets/hero-banner.svg" alt="Ranadheer Reddy — AI/ML & Backend Developer" width="100%">
-</p>
+# RANADHEER REDDY // AI & ML DEVELOPER PORTFOLIO
 
 <p align="center">
-  <a href="https://github.com/DenverCoder1/readme-typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=16&duration=3000&pause=800&color=22D3EE&center=true&vCenter=true&width=850&height=36&lines=Building+Scalable+AI%2FML+Architectures+%26+Backend+Systems;Designing+High-Performance+Full-Stack+Applications;Engineering+Intelligent+Agents+%26+Automation" alt="Animated typing text">
-  </a>
+  <b>B.TECH AI &amp; ML (3RD YEAR) · HYDERABAD</b><br>
+  <sub>AI/ML Architecture · Backend Engineering · Full-Stack Systems</sub>
 </p>
 
 <p align="center">
@@ -18,6 +10,12 @@
   <a href="https://github.com/singi-reddy-ranadheer"><img src="https://img.shields.io/badge/GitHub-Profile-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub"></a>
   <a href="https://leetcode.com/u/y7EGE6hhXD/"><img src="https://img.shields.io/badge/LeetCode-Profile-FFA116?style=flat-square&logo=leetcode&logoColor=white" alt="LeetCode"></a>
   <img src="https://img.shields.io/badge/Focus-AI%2FML_%26_Backend-7C3AED?style=flat-square&logo=probot&logoColor=white" alt="Focus">
+</p>
+
+<p align="center">
+  <a href="https://github.com/DenverCoder1/readme-typing-svg">
+    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=16&duration=3000&pause=800&color=22D3EE&center=true&vCenter=true&width=850&height=36&lines=Building+Scalable+AI%2FML+Architectures+%26+Backend+Systems;Designing+High-Performance+Full-Stack+Applications;Engineering+Intelligent+Agents+%26+Automation" alt="Animated typing text">
+  </a>
 </p>
 
 ---
@@ -49,7 +47,7 @@ I am an engineering undergraduate specializing in Artificial Intelligence, Machi
 
 ---
 
-## 🛠️ 03 // TECHNICAL STACK & ARCHITECTURE
+## 🛠️ 03 // TECHNICAL SKILLS & ARCHITECTURE
 
 <p align="center">
   <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
