@@ -1,53 +1,36 @@
-# Profile animation sources
+# Profile animation and visual direction
 
-This profile uses animated SVG and a small number of focused external generators.
+## Visual concept
 
-## Integrated projects
+The profile is themed as **Ricky.exe — Midnight Multiverse**: an original mix of
+shonen-anime energy, hacker-terminal UI, performance-car design and cosmic comic-book
+technology. The references are represented through broad visual motifs and plain-text
+fandom labels, not copied character artwork or franchise logos.
 
-- [README Arcade](https://github.com/ECD5A/README-Arcade), MIT License, pinned to commit
-  `5bceec30a4141524528c3ad8e4710017c359824a` (v1.0.1). Its documented GitHub Action
-  generates the Matrix contribution feed and contribution snake artwork as SVG files.
-  Generated assets are written to `dist/` and committed by
-  `.github/workflows/update-profile.yml`.
-- [readme-typing-svg](https://github.com/DenverCoder1/readme-typing-svg), MIT License.
-  The profile embeds its hosted SVG endpoint for a cycling terminal-style introduction.
-- `assets/terminal-hero.svg` is original profile artwork. Its movement uses SVG animation
-  elements rather than JavaScript or external CSS.
+- `assets/multiverse-hero.svg`: original animated hero with a spiritual-energy blade,
+  floating spellbook, abstract cosmic power core, hacking terminal and custom supercar art.
+- `assets/interests-strip.svg`: four panels for anime, Marvel, terminal culture and cars.
+- [README Arcade](https://github.com/ECD5A/README-Arcade), MIT License, pinned to
+  `5bceec30a4141524528c3ad8e4710017c359824a`: generates the live Matrix and contribution
+  snake artwork.
+- [readme-typing-svg](https://github.com/DenverCoder1/readme-typing-svg), MIT License:
+  hosted animated typing introduction.
 
-No third-party source code is copied into this repository. README Arcade is invoked as a
-version-pinned GitHub Action, and its generated SVG output is stored in this repository.
+## Refresh
 
-## Refresh behavior
+`.github/workflows/update-profile.yml` regenerates README project cards, then refreshes
+both contribution animations on push, daily schedule or manual dispatch. The output
+artifacts are committed under `dist/`.
 
-The workflow runs when the project registry, README template, generator, hero art, config,
-or workflow changes. It also runs once daily and can be started manually from the Actions tab.
+## Add a project
 
-The same workflow regenerates the README and both contribution animations. This keeps
-`projects.json` as the source of truth and avoids two workflows racing to commit to `main`.
+Edit `projects.json`. Required keys: `name`, `repo`, `description`, `stack` and
+`status`. Optional keys include `demo`, `image`, `featured` and `priority`.
+Run `python scripts/generate_readme.py` to preview the generated README locally.
 
-## Adding projects
+## GitHub rendering
 
-Add an object to `projects.json` with these required fields:
-
-- `name`
-- `repo` (repository name or `owner/repository`)
-- `description`
-- `stack` (array of technology labels)
-- `status`
-
-Optional fields:
-
-- `demo`: HTTPS URL to a live demo.
-- `image`: HTTPS URL to a project screenshot.
-- `featured`: set to `false` to hide a project from the README.
-- `priority`: numeric value; higher values appear first.
-
-Then run `python scripts/generate_readme.py` locally, or push the change and let GitHub
-Actions regenerate the profile.
-
-## Rendering note
-
-GitHub README files do not run custom JavaScript or CSS. This profile uses SVG images,
-SVG-native animation, and externally rendered typing SVGs instead. SVG animation support
-can vary by client or preview tool; the generated artwork has a static visual base so the
-profile remains readable when motion is not displayed.
+The README uses Markdown, supported HTML, hosted SVG images and generated SVG files.
+GitHub does not execute arbitrary JavaScript or custom CSS in README content. Native SVG
+animation may be rendered differently across browsers and clients; each visual keeps
+a readable static composition when animation is not played.

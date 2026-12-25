@@ -1,72 +1,85 @@
 <!--
-  RANADHEER REDDY // PROFILE TERMINAL
-  Edit README.template.md for layout and projects.json for project cards.
-  Run: python scripts/generate_readme.py
+  RANADHEER REDDY // MIDNIGHT MULTIVERSE
+  Layout: README.template.md | Projects: projects.json
+  Regenerate: python scripts/generate_readme.py
 -->
 <p align="center">
-  <img src="assets/terminal-hero.svg" alt="Animated cyberpunk terminal banner for Ranadheer Reddy" width="100%">
+  <img src="assets/multiverse-hero.svg" alt="Ranadheer Reddy — anime, hacking, cars and cosmic tech inspired developer profile" width="100%">
 </p>
 
 <p align="center">
   <a href="https://github.com/DenverCoder1/readme-typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&amp;weight=600&amp;size=18&amp;duration=2600&amp;pause=850&amp;color=38BDF8&amp;center=true&amp;vCenter=true&amp;width=920&amp;height=48&amp;lines=Building+intelligent+systems;AI%2FML+%7C+full-stack+development;Turning+ideas+into+working+products;Learning+by+building%2C+testing+and+shipping" alt="Animated terminal introduction">
+    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&amp;weight=600&amp;size=17&amp;duration=2700&amp;pause=750&amp;color=38BDF8&amp;center=true&amp;vCenter=true&amp;width=950&amp;height=48&amp;lines=AI%2FML+%7C+FULL-STACK+DEVELOPER;BLEACH+%C2%B7+BLACK+CLOVER+%C2%B7+JUJUTSU+KAISEN;HACKING+THE+TERMINAL%2C+BUILDING+THE+FUTURE;MARVEL+MULTIVERSE+%7C+AUTOMOTIVE+OBSESSION;BUILD+%C2%B7+LEARN+%C2%B7+SHIP" alt="Animated typing text cycling through my developer and fandom interests">
   </a>
 </p>
 
 <p align="center">
   <a href="https://www.linkedin.com/in/ranadheer-reddy-singi"><img src="https://img.shields.io/badge/LINKEDIN-CONNECT-0A66C2?style=for-the-badge&amp;logo=linkedin&amp;logoColor=white" alt="LinkedIn"></a>
   <a href="https://github.com/singi-reddy-ranadheer"><img src="https://img.shields.io/badge/GITHUB-FOLLOW-171717?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="GitHub"></a>
-  <img src="https://img.shields.io/badge/FOCUS-AI%2FML%20%2B%20SOFTWARE-7C3AED?style=for-the-badge" alt="AI and software focus">
+  <img src="https://img.shields.io/badge/AI%2FML-BUILDER-7C3AED?style=for-the-badge" alt="AI and ML builder">
+  <img src="https://img.shields.io/badge/MODE-MULTIVERSE-0E7490?style=for-the-badge" alt="Multiverse theme">
 </p>
 
 ---
 
-<h2 align="center"><code>01 // SYSTEM PROFILE</code></h2>
+<h2 align="center"><code>01 // PLAYER PROFILE</code></h2>
 
 <pre>
-╭─[ RANADHEER@GITHUB ]──────────────────────────────────────────────────╮
-│                                                                       │
-│  ID          : Ranadheer Reddy                                        │
-│  EDUCATION   : CSE (AI &amp; ML) · NMREC                                  │
-│  BASE        : Hyderabad, India                                       │
-│  INTERESTS   : AI/ML · LLMs · Full-stack · Automation                 │
-│  WORKFLOW    : Build → Test → Learn → Improve                         │
-│                                                                       │
-│  CURRENT MODE : [ ACTIVE ] Building practical software systems       │
-│                                                                       │
-╰─[ BUILD // LEARN // SHIP ]────────────────────────────────────────────╯
+╭─[ RICKY@MULTIVERSE ]─────────────────────────────────────────────────╮
+│                                                                      │
+│  NAME       : Ranadheer Reddy                                        │
+│  CLASS      : CSE (AI &amp; ML) Student · NMREC                          │
+│  BASE       : Hyderabad, India                                       │
+│  MAIN QUEST : AI/ML · Full-stack · Intelligent Systems               │
+│  SIDE QUEST : Anime · Marvel · Cars · Terminal rabbit holes          │
+│  BUILD LOOP : Imagine → Code → Test → Improve                        │
+│                                                                      │
+│  STATUS     : ONLINE // BUILDING SOMETHING                            │
+│                                                                      │
+╰─[ HACK THE PLAN // DRIVE THE DREAM ]─────────────────────────────────╯
 </pre>
 
-I'm a CSE (AI &amp; ML) student interested in building useful products with AI, full-stack development and practical automation. I enjoy taking ideas from problem statements to working prototypes, learning through implementation, and improving systems with feedback.
+I'm a CSE (AI &amp; ML) student who likes building practical software, experimenting with AI, and exploring how systems work. Outside the code editor, I'm into shonen anime, Marvel's cinematic universe, performance cars and all things terminal/hacker aesthetic.
 
-<h2 align="center"><code>02 // FEATURED PROJECTS</code></h2>
+<h2 align="center"><code>02 // OFF-DUTY MULTIVERSE</code></h2>
+
+<p align="center">
+  <img src="assets/interests-strip.svg" alt="Anime: Bleach, Black Clover and Jujutsu Kaisen; Marvel; terminal and hacking aesthetics; performance cars" width="100%">
+</p>
+
+<p align="center">
+  <sub>ANIME // BLEACH · BLACK CLOVER · JUJUTSU KAISEN</sub><br>
+  <sub>COMICS // MARVEL &nbsp; · &nbsp; AUTOMOTIVE // PERFORMANCE CARS &nbsp; · &nbsp; TECH // TERMINALS &amp; SYSTEMS</sub>
+</p>
+
+<h2 align="center"><code>03 // PROJECT ARMORY</code></h2>
 
 <!-- PROJECTS:START -->
 <!-- PROJECTS:END -->
 
-<p align="center"><sub>PROJECT REGISTRY // Edit projects.json to add, feature, hide or reorder projects. README cards regenerate automatically.</sub></p>
+<p align="center"><sub>PROJECT REGISTRY // Edit projects.json to add, feature, hide or reorder projects. Cards regenerate automatically.</sub></p>
 
-<h2 align="center"><code>03 // MATRIX CONTRIBUTION FEED</code></h2>
+<h2 align="center"><code>04 // MATRIX CONTRIBUTION FEED</code></h2>
 
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./dist/matrix-stream-dark.svg">
     <source media="(prefers-color-scheme: light)" srcset="./dist/matrix-stream.svg">
-    <img src="./dist/matrix-stream.svg" width="100%" alt="Animated Matrix mode contribution artwork">
+    <img src="./dist/matrix-stream.svg" width="100%" alt="Animated Matrix contribution art">
   </picture>
 </p>
 
-<h2 align="center"><code>04 // CONTRIBUTION ARCADE</code></h2>
+<h2 align="center"><code>05 // CONTRIBUTION ARCADE</code></h2>
 
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./dist/contribution-arcade-dark.svg">
     <source media="(prefers-color-scheme: light)" srcset="./dist/contribution-arcade.svg">
-    <img src="./dist/contribution-arcade.svg" width="100%" alt="Animated snake game built from GitHub contribution activity">
+    <img src="./dist/contribution-arcade.svg" width="100%" alt="Animated contribution snake">
   </picture>
 </p>
 
-<h2 align="center"><code>05 // TOOLKIT</code></h2>
+<h2 align="center"><code>06 // TECH LOADOUT</code></h2>
 
 <p align="center">
   <img src="https://img.shields.io/badge/PYTHON-3776AB?style=flat-square&amp;logo=python&amp;logoColor=white" alt="Python">
@@ -82,7 +95,7 @@ I'm a CSE (AI &amp; ML) student interested in building useful products with AI, 
   <img src="https://img.shields.io/badge/GITHUB_ACTIONS-2088FF?style=flat-square&amp;logo=githubactions&amp;logoColor=white" alt="GitHub Actions">
 </p>
 
-<h2 align="center"><code>06 // CONNECT</code></h2>
+<h2 align="center"><code>07 // CONNECT</code></h2>
 
 <p align="center">
   <a href="https://www.linkedin.com/in/ranadheer-reddy-singi">LINKEDIN</a>
@@ -91,5 +104,4 @@ I'm a CSE (AI &amp; ML) student interested in building useful products with AI, 
 </p>
 
 <p align="center"><sub>Open to internships and collaborative projects in AI/ML and software development.</sub></p>
-
-<p align="center"><sub>ANIMATION SOURCES &amp; REGENERATION: <a href="ANIMATIONS.md">ANIMATIONS.md</a></sub></p>
+<p align="center"><sub>ANIMATION SOURCES // <a href="ANIMATIONS.md">DOCUMENTATION</a></sub></p>

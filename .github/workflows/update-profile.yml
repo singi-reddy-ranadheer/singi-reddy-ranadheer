@@ -7,7 +7,8 @@ on:
       - "projects.json"
       - "README.template.md"
       - "scripts/generate_readme.py"
-      - "assets/terminal-hero.svg"
+      - "assets/multiverse-hero.svg"
+      - "assets/interests-strip.svg"
       - "readme-arcade.config.json"
       - ".github/workflows/update-profile.yml"
   schedule:
