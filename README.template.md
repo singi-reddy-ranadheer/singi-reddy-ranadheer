@@ -82,19 +82,7 @@ I am a 3rd-year B.Tech student focused on Artificial Intelligence, Machine Learn
 
 ---
 
-## 🎨 05 // CONTRIBUTION FEED
-
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./dist/matrix-stream-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="./dist/matrix-stream.svg">
-    <img src="./dist/matrix-stream.svg" width="100%" alt="Matrix contribution stream">
-  </picture>
-</p>
-
----
-
-## 🌐 06 // OFF-DUTY (ANIME, MARVEL & CARS)
+## 🌐 05 // OFF-DUTY (ANIME, MARVEL & CARS)
 
 <p align="center"><sub>Shonen anime (Bleach, Black Clover, JJK), Marvel cosmic universes, and high-performance automotive design.</sub></p>
 
