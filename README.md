@@ -1,4 +1,4 @@
-# RANADHEER REDDY // AI & ML DEVELOPER PORTFOLIO
+# S.RANADHEER REDDY // AI & ML DEVELOPER 
 
 <p align="center">
   <b>B.TECH AI &amp; ML (3RD YEAR) · HYDERABAD</b><br>
@@ -26,13 +26,11 @@
 ┌─────────────────────────────────────────────────────────────┐
 │ ricky@core:~$ cat executive_summary.json                    │
 │ ----------------------------------------------------------- │
-│ {                                                           │
-│   "engineer": "Ranadheer Reddy",                           │
+│   "engineer": "Ranadheer Reddy",                            │
 │   "education": "B.Tech Computer Science (AI & ML)",         │
 │   "core_competencies": ["AI/ML Systems", "Backend APIs"],   │
-│   "architecture_focus": ["FastAPI", "Spring Boot", "Docker"],│
-│   "execution": "Rigorous design, clean code, reliable delivery"│
-│ }                                                           │
+│   "architecture_focus": ["FastAPI", "Spring Boot", "Docker"]│
+│   "execution":"Rigorous design,clean code,reliable delivery"│
 └─────────────────────────────────────────────────────────────┘
 ```
 
