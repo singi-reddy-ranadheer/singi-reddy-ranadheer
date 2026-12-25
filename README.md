@@ -59,6 +59,7 @@ I'm a CSE (AI &amp; ML) student who likes building practical software, experimen
 <tr>
 <td width="50%" valign="top">
 <h3><a href="https://github.com/singi-reddy-ranadheer/Procure-Ai">01 // ProcureAI</a></h3>
+
 <p>Evidence-first procurement and bid-readiness workflows for MSMEs, with document extraction and explainable compliance checks.</p>
 <p><code>FastAPI</code> &nbsp; <code>React</code> &nbsp; <code>TypeScript</code> &nbsp; <code>PostgreSQL</code> &nbsp; <code>Gemini</code></p>
 <p><sub>STATUS // IN DEVELOPMENT</sub></p>
@@ -66,6 +67,7 @@ I'm a CSE (AI &amp; ML) student who likes building practical software, experimen
 </td>
 <td width="50%" valign="top">
 <h3><a href="https://github.com/singi-reddy-ranadheer/smart-bus">02 // Smart Bus AI</a></h3>
+
 <p>Connected transport platform for live fleet tracking, passenger and driver workflows, predictive ETAs, and route intelligence.</p>
 <p><code>Next.js</code> &nbsp; <code>NestJS</code> &nbsp; <code>FastAPI</code> &nbsp; <code>Supabase</code> &nbsp; <code>Turborepo</code></p>
 <p><sub>STATUS // BUILDING</sub></p>
@@ -75,6 +77,7 @@ I'm a CSE (AI &amp; ML) student who likes building practical software, experimen
 <tr>
 <td width="50%" valign="top">
 <h3><a href="https://github.com/singi-reddy-ranadheer/DeployMind">03 // DeployMind</a></h3>
+
 <p>Deployment-risk analysis that recalls past deployment outcomes and turns them into structured review recommendations.</p>
 <p><code>Python</code> &nbsp; <code>FastAPI</code> &nbsp; <code>Hindsight</code> &nbsp; <code>Jev</code> &nbsp; <code>Groq</code></p>
 <p><sub>STATUS // PROTOTYPE</sub></p>
@@ -82,6 +85,7 @@ I'm a CSE (AI &amp; ML) student who likes building practical software, experimen
 </td>
 <td width="50%" valign="top">
 <h3><a href="https://github.com/singi-reddy-ranadheer/LEARNX">04 // LearnX</a></h3>
+
 <p>Personalized learning platform with an AI tutor, adaptive quizzes, voice interaction, and memory-based conversations.</p>
 <p><code>Next.js</code> &nbsp; <code>TypeScript</code> &nbsp; <code>Spring Boot</code> &nbsp; <code>Supabase</code> &nbsp; <code>Gemini</code></p>
 <p><sub>STATUS // LIVE</sub></p>
@@ -91,6 +95,7 @@ I'm a CSE (AI &amp; ML) student who likes building practical software, experimen
 <tr>
 <td width="50%" valign="top">
 <h3><a href="https://github.com/singi-reddy-ranadheer/PCOS-AI-WEBPAGE">05 // PCOS Smart Assistant</a></h3>
+
 <p>Multilingual health-awareness app with symptom tracking, educational insights, and AI-assisted Q&amp;A.</p>
 <p><code>JavaScript</code> &nbsp; <code>Python</code> &nbsp; <code>Flask</code> &nbsp; <code>OpenRouter</code> &nbsp; <code>Supabase</code></p>
 <p><sub>STATUS // LIVE</sub></p>
