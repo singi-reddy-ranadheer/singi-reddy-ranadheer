@@ -1,4 +1,4 @@
-# S.RANADHEER REDDY // AI & ML DEVELOPER 
+# RANADHEER REDDY // AI & ML DEVELOPER PORTFOLIO
 
 <p align="center">
   <b>B.TECH AI &amp; ML (3RD YEAR) · HYDERABAD</b><br>
@@ -26,11 +26,13 @@
 ┌─────────────────────────────────────────────────────────────┐
 │ ricky@core:~$ cat executive_summary.json                    │
 │ ----------------------------------------------------------- │
-│   "engineer": "Ranadheer Reddy",                            │
+│ {                                                           │
+│   "engineer": "Ranadheer Reddy",                           │
 │   "education": "B.Tech Computer Science (AI & ML)",         │
 │   "core_competencies": ["AI/ML Systems", "Backend APIs"],   │
-│   "architecture_focus": ["FastAPI", "Spring Boot", "Docker"]│
-│   "execution":"Rigorous design,clean code,reliable delivery"│
+│   "architecture_focus": ["FastAPI", "Spring Boot", "Docker"],│
+│   "execution": "Rigorous design, clean code, reliable delivery"│
+│ }                                                           │
 └─────────────────────────────────────────────────────────────┘
 ```
 
@@ -206,3 +208,5 @@ Multilingual health-awareness and symptom-tracking application with AI-assisted 
 </details>
 
 ---
+
+<p align="center"><sub>Want to add a project? Edit <code>projects.json</code> — the profile updates automatically.</sub></p>
